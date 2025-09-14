@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Marjoha — Menu</title>
+  <style>
+    .h11{
+      text-align: center;
+    }
+    :root{
+      --bg:#111;
+      --card:#1f1f1f;
+      --card-light:#2a2a2a;
+      --accent:#f5a623;
+      --text:#f5f5f5;
+      --muted:#ccc;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+    body{margin:0; background:var(--bg); color:var(--text);}
+    header{display:flex; gap:10px; padding:16px; background:#000;}
+    header .btn{background:var(--card); padding:12px 20px; border-radius:6px; cursor:pointer; transition:.2s;}
+    header .btn:hover{background:var(--accent); color:#000;}
+
+    .categories{display:grid; grid-template-columns:repeat(2,1fr); gap:14px; padding:20px;}
+    .tile{background:var(--card-light); border-radius:10px; padding:24px; text-align:center; cursor:pointer; transition:.2s;}
+    .tile:hover{background:var(--accent); color:#000;}
+    .tile.wide{grid-column:span 2;}
+    .tile img{width:60px; height:60px; margin-bottom:10px;}
+    .tile h3{margin:0; font-size:18px; font-weight:600;}
+
+    .subrow{display:flex; gap:12px; overflow-x:auto; padding:16px; background:#181818;}
+    .subcard{min-width:130px; background:var(--card-light); border-radius:10px; padding:12px; text-align:center; cursor:pointer; transition:.2s;}
+    .subcard:hover{background:var(--accent); color:#000;}
+    .subcard img{width:100%; border-radius:8px; height:80px; object-fit:cover;}
+    .subcard span{display:block; margin-top:8px; font-size:15px; font-weight:500;}
+
+    .section{padding:20px;}
+    .section h2{margin:0 0 10px;}
+
+    footer{background:#000; color:var(--muted); text-align:center; padding:14px;}
+    footer a{color:var(--accent); text-decoration:none;}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="btn" onclick="openMenu()">Menu</div>
+    <div class="btn">About</div>
+  </header>
+
+  <main>
+    <div class="categories">
+      <div class="tile" onclick="showCategory('Food')"><img src="https://cdn-icons-png.flaticon.com/512/3075/3075977.png"><h3>Burgers</h3></div>
+      <div class="tile" onclick="showCategory('Beverages')"><img src="https://cdn-icons-png.flaticon.com/512/3075/3075975.png"><h3>Drinks</h3></div>
+      
+      <div class="tile" onclick="showCategory('Tobacco')"><img src="C:\Users\User\OneDrive\Desktop\depositphotos_91700414-stock-illustration-hookah-vector-illustration.jpg"><h3>Tobacco</h3></div>
+      <div class="tile" onclick="showCategory('Dabadoo Kids')"><img src="C:\Users\User\OneDrive\Desktop\151816_3378479_465031_image.jpg"><h3>Dabadoo Kids</h3></div>
+      <div class="tile " onclick="showCategory('Dessert')"><img src="C:\Users\User\OneDrive\Desktop\pngtree-cute-cartoon-hand-drawn-strawberry-chocolate-cupcake-vector-dessert-icon-png-image_2605120.jpg"><h3>Dessert</h3></div>
+    
+    <div class="tile" onclick="showCategory('Plates')"><img src="C:\Users\User\OneDrive\Desktop\images.png"><h3>Plates</h3>
+</div>
+ 
+    <div class="section">
+
+      <p id="sectionContent">Welcome to Marjoha! Select a category above to see our delicious menu items with images and details.</p>
+    </div>
+ 
+  </main>   
+
+  <footer>
+    menu.omegasoftware.ca — <a href="https://hen1122330.github.io/Marjoha--menu/" target="_blank">View Original</a>
+  </footer>
+
+  <script>
+    function showCategory(name){
+      document.getElementById('sectionTitle').textContent = name;
+      document.getElementById('sectionContent').textContent = 'Showing items for ' + name + '. Replace this with real menu items.';
+    }
+
+    function openMenu(){
+      window.open('https://hen1122330.github.io/Marjoha--menu/', '_blank');
+    }
+  </script>
+</body>
+</html>
